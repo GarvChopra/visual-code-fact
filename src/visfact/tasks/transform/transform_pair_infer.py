@@ -1,19 +1,19 @@
-# VisFact/tasks/transform/transform_pair_infer.py
+# visfact/tasks/transform/transform_pair_infer.py
 import random
 from typing import Any, Dict, List, Tuple
 from PIL import Image, ImageDraw
 
-from VisFact.base import Task
-from VisFact.registry import register_task
-from VisFact.config import (
+from visfact.base import Task
+from visfact.registry import register_task
+from visfact.config import (
     OUT_CELL,
     IMG_EQUAL_TOL,
     EQUAL_HASH_MAX_BITS,
     MAX_BUILD_RETRIES,
 )
-from VisFact.tasks.symmetry.common import strong_same
-from VisFact.utils.specs import _prefer_asym_mode
-from VisFact.utils.drawing import (
+from visfact.tasks.symmetry.common import strong_same
+from visfact.utils.specs import _prefer_asym_mode
+from visfact.utils.drawing import (
     tight_crop_rgba, ensure_transparent, paste_rgba,
 )
 from .common import (

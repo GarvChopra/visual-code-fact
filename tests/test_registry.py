@@ -2,7 +2,7 @@ from pathlib import Path
 
 import yaml
 
-from VisFact.registry import build_task_registry
+from visfact.registry import build_task_registry
 
 
 EXPECTED_TASKS = {

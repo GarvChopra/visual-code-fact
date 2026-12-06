@@ -1,4 +1,4 @@
-# VisFact/motifs/__init__.py
+# visfact/motifs/__init__.py
 from .polygon import PolygonMotif
 from .dot import DotMotif
 from .stripes import StripesMotif

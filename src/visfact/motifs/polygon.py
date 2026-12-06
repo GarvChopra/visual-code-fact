@@ -1,4 +1,4 @@
-# VisFact/motifs/polygon.py
+# visfact/motifs/polygon.py
 import math, random
 from PIL import Image, ImageDraw
 from ..base import Motif

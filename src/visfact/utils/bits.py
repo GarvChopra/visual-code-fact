@@ -1,4 +1,4 @@
-# VisFact/utils/bits.py
+# visfact/utils/bits.py
 import random
 from typing import List
 

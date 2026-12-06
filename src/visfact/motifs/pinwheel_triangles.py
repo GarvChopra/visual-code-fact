@@ -1,4 +1,4 @@
-# VisFact/motifs/pinwheel_triangles.py
+# visfact/motifs/pinwheel_triangles.py
 import math, random
 from PIL import Image, ImageDraw
 

@@ -1,5 +1,5 @@
-# VisFact/motifs/fractal.py
-# VisFact/motifs/fractal.py
+# visfact/motifs/fractal.py
+# visfact/motifs/fractal.py
 import math, random
 from typing import List, Tuple
 from PIL import Image, ImageDraw

@@ -1,4 +1,4 @@
-# VisFact/tasks/shape_count.py
+# visfact/tasks/shape_count.py
 from __future__ import annotations
 import math, random
 from dataclasses import dataclass
@@ -6,20 +6,20 @@ from typing import Any, Dict, Tuple, List, Optional, Set, Callable
 
 from PIL import Image, ImageDraw
 
-from VisFact.base import Task
-from VisFact.registry import register_task
-from VisFact.config import MAX_BUILD_RETRIES
+from visfact.base import Task
+from visfact.registry import register_task
+from visfact.config import MAX_BUILD_RETRIES
 
 # Optional charts palette (soft, distinct colors)
 try:
-    from VisFact.charts import choose_colors   # returns (hex_colors, _)
+    from visfact.charts import choose_colors   # returns (hex_colors, _)
     _HAVE_CHARTS = True
 except Exception:
     _HAVE_CHARTS = False
 
 # Weighted choice (tiles-style)
 try:
-    from VisFact.utils.rng import choice_weighted
+    from visfact.utils.rng import choice_weighted
 except Exception:
     # Minimal fallback if utils.rng is not available
     def choice_weighted(rng: random.Random, items: List[Any], weights: List[float]) -> Any:
@@ -627,7 +627,7 @@ class ShapeCountTask(Task):
 
     Mirrors the weighted-selection style used in tiles tasks. Irregular samplers include line‑drop grids,
     polyomino (axis & skew), and inscribed with dropped layers. Regular samplers include perfect grids,
-    staircase, and triangular lattice. :contentReference[oaicite:4]{index=4} :contentReference[oaicite:5]{index=5}
+    staircase, and triangular lattice.
     """
     name = "shape_count"
 

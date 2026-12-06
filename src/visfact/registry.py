@@ -1,4 +1,4 @@
-# VisFact/registry.py
+# visfact/registry.py
 import random
 import importlib
 from typing import Dict, List, Type

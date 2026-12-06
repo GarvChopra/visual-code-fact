@@ -1,4 +1,4 @@
-# VisFact/motifs/polyhex.py
+# visfact/motifs/polyhex.py
 import math
 import random
 from typing import List, Tuple

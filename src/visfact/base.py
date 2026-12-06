@@ -1,4 +1,4 @@
-# VisFact/base.py
+# visfact/base.py
 import random
 from dataclasses import dataclass
 from typing import Dict, List, Tuple, Optional

@@ -5,12 +5,12 @@ from PIL import Image
 import math
 import numpy as np
 
-from VisFact.base import Task
-from VisFact.registry import register_task
-from VisFact.config import MAX_BUILD_RETRIES, OUT_CELL
-from VisFact.utils.drawing import tight_crop_rgba
+from visfact.base import Task
+from visfact.registry import register_task
+from visfact.config import MAX_BUILD_RETRIES, OUT_CELL
+from visfact.utils.drawing import tight_crop_rgba
 
-from VisFact.charts import (
+from visfact.charts import (
     ChartSpec,
     CHART_MIN_K, CHART_MAX_K,
     compute_chart_complexity,
@@ -21,7 +21,7 @@ from VisFact.charts import (
 )
 
 # composition utilities (same as sequence tasks)
-from VisFact.utils.drawing import (
+from visfact.utils.drawing import (
     load_font, crisp_option_tile, labels_default,
     compose_top_bottom, compose_options_row, _pad_width_center
 )
@@ -141,7 +141,7 @@ def _resize_to_square_rgba(im: Image.Image, side: int) -> Image.Image:
         im = im.convert("RGBA")
     return im.resize((side, side), Image.LANCZOS)
 
-from VisFact.utils.drawing import tight_crop_rgba  # already used in sequence tasks :contentReference[oaicite:2]{index=2}
+from visfact.utils.drawing import tight_crop_rgba  # already used in sequence tasks
 
 def _meets_diff_threshold(p: List[int], q: List[int]) -> bool:
     """Return True if ∃ color i with either rel ≥ DISTRACTOR_MIN_REL or abs ≥ DISTRACTOR_MIN_ABS."""

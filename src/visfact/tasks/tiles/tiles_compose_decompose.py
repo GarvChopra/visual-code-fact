@@ -1,14 +1,14 @@
-# VisFact/tasks/tiles/tiles_compose_decompose.py
+# visfact/tasks/tiles/tiles_compose_decompose.py
 from __future__ import annotations
 import random
 from typing import Any, Dict, List, Optional, Sequence, Set, Tuple
 from dataclasses import dataclass
 
-from VisFact.base import Task
-from VisFact.registry import register_task
+from visfact.base import Task
+from visfact.registry import register_task
 from .common import MIN_TILING_WH, _max_wh_for, _out_px_for_dims, _components
-from VisFact.tilings import TilingSpec, create_tiling, build_dual_graph, Colorer
-from VisFact.config import MAX_BUILD_RETRIES, OUT_CELL, COLORS_NAMES
+from visfact.tilings import TilingSpec, create_tiling, build_dual_graph, Colorer
+from visfact.config import MAX_BUILD_RETRIES, OUT_CELL, COLORS_NAMES
 
 # Compose + drawing helpers
 from ...utils.drawing import (

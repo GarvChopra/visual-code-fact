@@ -1,4 +1,4 @@
-# VisFact/tasks/geometric/geometric_position.py
+# visfact/tasks/geometric/geometric_position.py
 from __future__ import annotations
 import math, random
 from dataclasses import dataclass
@@ -6,16 +6,16 @@ from typing import List, Tuple, Dict, Optional, Iterable
 
 from PIL import Image, ImageDraw
 
-from VisFact.base import Task
-from VisFact.registry import register_task
-from VisFact.config import MAX_BUILD_RETRIES
+from visfact.base import Task
+from visfact.registry import register_task
+from visfact.config import MAX_BUILD_RETRIES
 
 # Reuse background from geometry module
-from VisFact.geometry import graph_paper_rgb
+from visfact.geometry import graph_paper_rgb
 
 # Optional RGBA paste helper (like geometric_sort)
 try:
-    from VisFact.utils.drawing import paste_rgba  # type: ignore
+    from visfact.utils.drawing import paste_rgba  # type: ignore
 except Exception:
     paste_rgba = None
 

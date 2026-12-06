@@ -1,4 +1,4 @@
-# VisFact/utils/geom.py
+# visfact/utils/geom.py
 import math
 from typing import List, Tuple
 

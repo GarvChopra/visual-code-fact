@@ -1,4 +1,4 @@
-# VisFact/motifs/glyph.py
+# visfact/motifs/glyph.py
 import math, random
 from typing import List, Tuple
 from PIL import Image, ImageDraw

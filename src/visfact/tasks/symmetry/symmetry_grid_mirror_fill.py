@@ -1,4 +1,4 @@
-# VisFact/tasks/symmetry/symmetry_grid_mirror_fill.py
+# visfact/tasks/symmetry/symmetry_grid_mirror_fill.py
 import random
 from typing import Any, Dict, List, Tuple
 from PIL import Image

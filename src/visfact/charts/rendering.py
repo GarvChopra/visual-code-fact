@@ -1,11 +1,11 @@
-# VisFact/charts/rendering.py
+# visfact/charts/rendering.py
 from __future__ import annotations
 import math
 from typing import List, Tuple, Optional
 from PIL import Image, ImageDraw, ImageFont
 
 try:
-    from VisFact.utils.drawing import load_font as _load_font_project  # type: ignore
+    from visfact.utils.drawing import load_font as _load_font_project  # type: ignore
 except Exception:
     _load_font_project = None
 

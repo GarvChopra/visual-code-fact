@@ -1,4 +1,4 @@
-# VisFact/geometry/common.py
+# visfact/geometry/common.py
 from __future__ import annotations
 import math, random
 from dataclasses import dataclass
@@ -14,7 +14,7 @@ MIN_RELATIVE_GAP = 0.10  # |vi - vj| / max(vi, vj) >= 10%
 
 # Robust font loader patterned after charts/rendering.py
 try:
-    from VisFact.utils.drawing import load_font as _load_font_project  # type: ignore
+    from visfact.utils.drawing import load_font as _load_font_project  # type: ignore
 except Exception:
     _load_font_project = None
 

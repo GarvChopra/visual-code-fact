@@ -1,6 +1,6 @@
-# VisFact/utils/colors.py
+# visfact/utils/colors.py
 from __future__ import annotations
-from VisFact.config import COLORS_NAMES
+from visfact.config import COLORS_NAMES
 
 
 def color_label(hex_str: str) -> str:

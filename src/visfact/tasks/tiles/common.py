@@ -1,10 +1,10 @@
-# VisFact/tasks/tiles/common.py
+# visfact/tasks/tiles/common.py
 
 """Shared helpers and constants for tile-based tasks."""
 
 from typing import Dict, List, Optional, Set
 
-from VisFact.config import OUT_CELL
+from visfact.config import OUT_CELL
 
 MIN_TILING_WH = 3
 MAX_TILING_WH_DEFAULT = 10

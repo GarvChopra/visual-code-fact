@@ -1,4 +1,4 @@
-# VisFact/motifs/segment.py
+# visfact/motifs/segment.py
 import math
 import random
 from typing import List, Tuple, Optional

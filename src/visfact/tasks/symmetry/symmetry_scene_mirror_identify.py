@@ -1,4 +1,4 @@
-# VisFact/tasks/symmetry/symmetry_scene_mirror_identify.py
+# visfact/tasks/symmetry/symmetry_scene_mirror_identify.py
 import random
 from typing import Any, Dict, List, Tuple, Optional
 from PIL import Image, ImageDraw

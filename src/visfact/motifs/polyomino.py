@@ -1,4 +1,4 @@
-# VisFact/motifs/polyomino.py
+# visfact/motifs/polyomino.py
 import random
 from typing import List, Tuple
 from PIL import Image, ImageDraw

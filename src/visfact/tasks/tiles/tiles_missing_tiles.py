@@ -1,18 +1,18 @@
-# VisFact/tasks/tiles/tiles_missing_tiles.py
+# visfact/tasks/tiles/tiles_missing_tiles.py
 from __future__ import annotations
 import math
 import random
 from typing import Any, Dict, List, Optional, Sequence, Set, Tuple
 
-from VisFact.base import Task
+from visfact.base import Task
 from .common import _max_wh_for, _out_px_for_dims
-from VisFact.registry import register_task
-from VisFact.config import OUT_CELL, MAX_BUILD_RETRIES
+from visfact.registry import register_task
+from visfact.config import OUT_CELL, MAX_BUILD_RETRIES
 from ...utils.rng import choice_weighted
 from PIL import Image, ImageDraw
 import numpy as np
 
-from VisFact.tilings import (
+from visfact.tilings import (
     TilingSpec, create_tiling, Colorer, build_dual_graph,
 )
 

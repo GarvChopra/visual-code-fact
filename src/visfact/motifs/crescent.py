@@ -1,4 +1,4 @@
-# VisFact/motifs/crescent.py
+# visfact/motifs/crescent.py
 import math, random
 from PIL import Image, ImageDraw, ImageOps, ImageChops, ImageFilter
 

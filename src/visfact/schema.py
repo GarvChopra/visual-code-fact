@@ -1,4 +1,4 @@
-# VisFact/schema.py
+# visfact/schema.py
 from dataclasses import dataclass, field, replace, asdict
 from typing import Any, Dict, List, Optional, Tuple
 

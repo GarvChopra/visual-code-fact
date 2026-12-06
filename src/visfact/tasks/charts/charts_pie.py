@@ -1,14 +1,14 @@
-# VisFact/tasks/charts/charts_pie.py
+# visfact/tasks/charts/charts_pie.py
 from __future__ import annotations
 import math
 import random
 from typing import Any, Dict, List, Tuple
 
-from VisFact.base import Task
-from VisFact.registry import register_task
-from VisFact.config import MAX_BUILD_RETRIES
+from visfact.base import Task
+from visfact.registry import register_task
+from visfact.config import MAX_BUILD_RETRIES
 
-from VisFact.charts import (
+from visfact.charts import (
     ChartSpec,
     CHART_MIN_K, CHART_MAX_K,
     compute_chart_complexity,

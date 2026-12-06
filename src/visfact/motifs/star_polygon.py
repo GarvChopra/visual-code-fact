@@ -1,4 +1,4 @@
-# VisFact/motifs/star_polygon.py
+# visfact/motifs/star_polygon.py
 import math, random
 from typing import List, Tuple
 from PIL import Image, ImageDraw, ImageChops, ImageFilter

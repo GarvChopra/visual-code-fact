@@ -73,7 +73,7 @@ ROW_STAGGER_FRAC = 0.5
 # Render scale (high‑res like frieze → crisp edges)
 PATCH_TILE_SCALE: float = 2.0   # 2× SS resolution for composition; no downscale after
 
-# Label band (same style as your seq tasks)  :contentReference[oaicite:9]{index=9}
+# Label band (same style as your seq tasks)
 LABEL_FRAC = 0.16
 LABEL_MIN_PX = 14
 LABEL_MAX_PX = 32
@@ -93,9 +93,9 @@ def _rot240(im: Image.Image) -> Image.Image: return rot(im, 240)
 def _rot300(im: Image.Image) -> Image.Image: return rot(im, 300)
 
 # ─────────────────────────────────────────────────────────────────────────────
-# Crisp scaling & alpha hygiene (ported from frieze)  :contentReference[oaicite:10]{index=10} :contentReference[oaicite:11]{index=11}
+# Crisp scaling & alpha hygiene (ported from frieze)
 
-# --- crisp scaling & subtle alpha grow (same spirit as frieze).  :contentReference[oaicite:8]{index=8}
+# --- crisp scaling & subtle alpha grow (same spirit as frieze).
 def _scale_longer_side_crisp(im: Image.Image, target: int) -> Image.Image:
     if im.mode != "RGBA": im = im.convert("RGBA")
     w, h = im.size
@@ -317,7 +317,7 @@ def _apply_ops(im: Image.Image, ops: dict) -> Image.Image:
     if ang:
         im = im.rotate(ang, resample=Image.BICUBIC, expand=True)
     # re‑crop (pad a hair to protect thin rims on circles)
-    return tight_crop_rgba(im, pad=2)  # :contentReference[oaicite:10]{index=10}
+    return tight_crop_rgba(im, pad=2)  #
 
 # --- compute worst‑case bbox over the ops used by a wallpaper group
 def _max_bbox_under_ops(base: Image.Image, ops_list: list[dict]) -> tuple[int,int]:
@@ -385,7 +385,7 @@ def _render_wallpaper_tile(base_item: Image.Image,
     then downsample and add the crisp inner border.
     """
 
-    # --- per-item slot size from rows/cols & gap (same layout math as your sequence task). :contentReference[oaicite:11]{index=11}
+    # --- per-item slot size from rows/cols & gap (same layout math as your sequence task).
     gap = max(6, SS_CELL // 40)
     margin = max(10, SS_CELL // 20)
     w_slot = (SS_CELL - 2*margin - (cols - 1)*gap) // cols
@@ -393,7 +393,7 @@ def _render_wallpaper_tile(base_item: Image.Image,
 
     # --- 1) pick all ops used by this tile and scale base to the worst case
     ops_list = [ops_grid[j][i] for j in range(rows) for i in range(cols)]
-    raw = tight_crop_rgba(base_item)                 # keep RGBA, remove empty margins  :contentReference[oaicite:12]{index=12}
+    raw = tight_crop_rgba(base_item)                 # keep RGBA, remove empty margins
     max_w, max_h = _max_bbox_under_ops(raw, ops_list)
     # leave safety for within-slot inner offsets
     max_inner_dx = max(abs(o.get("dx", 0)) for o in ops_list) if ops_list else 0
@@ -622,7 +622,7 @@ class SymmetryWallpaperGroupsTask(Task):
         self.opt_min_delta = float(OPT_UNIQUENESS_MIN)
 
     def generate_instance(self, motif_impls: Dict[str, Any], rng: random.Random):
-        # ---- Choose motif family with the same weights as frieze ----  :contentReference[oaicite:12]{index=12} :contentReference[oaicite:13]{index=13}
+        # ---- Choose motif family with the same weights as frieze ----
         allowed = [k for k in motif_impls.keys() if MOTIF_WEIGHTS.get(k, 0) > 0] or list(motif_impls.keys())
         if not allowed: raise RuntimeError(f"{self.name}: no motifs available.")
         items = []

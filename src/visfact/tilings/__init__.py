@@ -1,4 +1,4 @@
-# VisFact/tilings/__init__.py
+# visfact/tilings/__init__.py
 from ..base import Tiling, Vertex, Edge, Cell, TilingPatch
 from ..schema import TilingSpec
 from ..registry import register_tiling, create_tiling, get_tiling_names

@@ -1,4 +1,4 @@
-# VisFact/config.py
+# visfact/config.py
 # Global rendering + dataset config
 
 SUPERSAMPLE = 1

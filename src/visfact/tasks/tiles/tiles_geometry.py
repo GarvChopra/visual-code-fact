@@ -1,19 +1,19 @@
-# VisFact/tasks/tiles/tiles_geometry.py
+# visfact/tasks/tiles/tiles_geometry.py
 from __future__ import annotations
 import random
 from typing import Any, Dict, List, Optional, Set, Tuple
 
-from VisFact.base import Task
+from visfact.base import Task
 from .common import MIN_TILING_WH, MAX_TILING_WH_DEFAULT, _max_wh_for, _components, _out_px_for_dims
-from VisFact.registry import register_task
-from VisFact.utils.drawing import render_patch_crisp
-from VisFact.config import MAX_BUILD_RETRIES, COLORS_NAMES
+from visfact.registry import register_task
+from visfact.utils.drawing import render_patch_crisp
+from visfact.config import MAX_BUILD_RETRIES, COLORS_NAMES
 from ...utils.rng import choice_weighted
 from ...utils.colors import color_label
 
 COLORS = list(COLORS_NAMES)
 
-from VisFact.tilings import (
+from visfact.tilings import (
     TilingSpec, create_tiling, build_dual_graph
 )
 

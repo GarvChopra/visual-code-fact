@@ -1,4 +1,4 @@
-# VisFact/motifs/stripes.py
+# visfact/motifs/stripes.py
 from PIL import Image, ImageDraw
 from ..base import Motif
 from ..schema import MotifSpec

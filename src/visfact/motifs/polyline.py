@@ -1,4 +1,4 @@
-# VisFact/motifs/polyline.py
+# visfact/motifs/polyline.py
 import math
 import random
 from typing import List, Tuple

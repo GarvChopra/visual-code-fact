@@ -1,4 +1,4 @@
-# VisFact/motifs/gear.py
+# visfact/motifs/gear.py
 import math, random
 from typing import List, Tuple
 from PIL import Image, ImageDraw, ImageChops, ImageFilter

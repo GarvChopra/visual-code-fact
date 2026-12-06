@@ -1,4 +1,4 @@
-# VisFact/motifs/rings.py
+# visfact/motifs/rings.py
 import math, random
 from PIL import Image, ImageDraw
 from ..base import Motif

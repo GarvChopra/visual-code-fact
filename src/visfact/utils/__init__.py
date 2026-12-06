@@ -1,1 +1,1 @@
-# VisFact/utils/__init__.py
+# visfact/utils/__init__.py

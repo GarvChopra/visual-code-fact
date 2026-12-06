@@ -4,9 +4,9 @@ import math
 from typing import Any, Dict, List, Optional, Tuple, Callable
 from PIL import Image, ImageDraw, ImageOps
 
-from VisFact.base import Task
-from VisFact.registry import register_task
-from VisFact.config import (
+from visfact.base import Task
+from visfact.registry import register_task
+from visfact.config import (
     OUT_CELL,
     IMG_DIFF_MIN,
     OPT_UNIQUENESS_MIN,
@@ -15,9 +15,9 @@ from VisFact.config import (
     EQUAL_HASH_MAX_BITS,
     MAX_BUILD_RETRIES,
 )
-from VisFact.tasks.symmetry.common import sig, strong_same, strong_distinct, pairwise_unique
-from VisFact.utils.specs import _prefer_asym_mode
-from VisFact.utils.drawing import (
+from visfact.tasks.symmetry.common import sig, strong_same, strong_distinct, pairwise_unique
+from visfact.utils.specs import _prefer_asym_mode
+from visfact.utils.drawing import (
     load_font, crisp_option_tile, tight_crop_rgba, ensure_transparent,
     add_tile_border, paste_rgba
 )

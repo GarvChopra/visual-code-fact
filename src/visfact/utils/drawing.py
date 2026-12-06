@@ -1,4 +1,4 @@
-# VisFact/utils/drawing.py
+# visfact/utils/drawing.py
 import random
 from PIL import Image, ImageDraw, ImageOps, ImageFont, ImageChops
 from typing import List, Optional, Dict, Tuple, Union

@@ -1,4 +1,4 @@
-# VisFact/engine.py
+# visfact/engine.py
 import os, json, random, argparse, re
 from dataclasses import asdict
 from pathlib import Path

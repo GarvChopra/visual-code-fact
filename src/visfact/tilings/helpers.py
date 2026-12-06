@@ -1,4 +1,4 @@
-# VisFact/tilings/helpers.py
+# visfact/tilings/helpers.py
 from typing import List, Sequence, Iterable
 
 from ..base import Vertex, Edge, Cell, TilingPatch

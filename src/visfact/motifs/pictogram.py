@@ -1,5 +1,5 @@
-# VisFact/motifs/pictogram.py
-# VisFact/motifs/pictogram.py
+# visfact/motifs/pictogram.py
+# visfact/motifs/pictogram.py
 import math, random
 from typing import List, Tuple, Dict
 from PIL import Image, ImageDraw

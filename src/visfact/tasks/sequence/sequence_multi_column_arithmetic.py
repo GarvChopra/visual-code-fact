@@ -1,4 +1,4 @@
-# VisFact/tasks/sequence/sequence_multi_column_arithmetic.py
+# visfact/tasks/sequence/sequence_multi_column_arithmetic.py
 import random
 from typing import Any, Dict, List, Tuple
 from PIL import Image, ImageDraw

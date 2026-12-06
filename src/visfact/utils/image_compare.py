@@ -1,4 +1,4 @@
-# VisFact/utils/image_compare.py
+# visfact/utils/image_compare.py
 """Image similarity and hashing utilities shared across tasks."""
 
 import hashlib

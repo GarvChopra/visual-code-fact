@@ -1,4 +1,4 @@
-# VisFact/tasks/rect_venn/rect_venn.py
+# visfact/tasks/rect_venn/rect_venn.py
 from __future__ import annotations
 import math, random
 from dataclasses import dataclass
@@ -7,9 +7,9 @@ from bisect import bisect_right
 
 from PIL import Image, ImageDraw, ImageFont
 
-from VisFact.base import Task
-from VisFact.registry import register_task
-from VisFact.config import MAX_BUILD_RETRIES
+from visfact.base import Task
+from visfact.registry import register_task
+from visfact.config import MAX_BUILD_RETRIES
 
 # ----------------------------- config -----------------------------
 W_DEFAULT, H_DEFAULT = 1024, 768

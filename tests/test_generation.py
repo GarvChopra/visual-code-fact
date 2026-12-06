@@ -1,6 +1,6 @@
 import random
 
-from VisFact.registry import build_motif_registry, build_task_registry
+from visfact.registry import build_motif_registry, build_task_registry
 
 
 SMOKE_TASKS = [

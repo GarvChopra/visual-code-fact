@@ -1,4 +1,4 @@
-# VisFact/motifs/bars.py
+# visfact/motifs/bars.py
 import random
 from typing import List
 from PIL import Image, ImageDraw

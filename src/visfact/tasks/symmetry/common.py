@@ -1,4 +1,4 @@
-# VisFact/tasks/symmetry/common.py
+# visfact/tasks/symmetry/common.py
 """Common symmetry utilities and transforms."""
 
 from ...utils.image_compare import (

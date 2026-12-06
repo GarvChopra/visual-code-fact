@@ -1,4 +1,4 @@
-# VisFact/motifs/icons.py
+# visfact/motifs/icons.py
 import io
 import random
 import math

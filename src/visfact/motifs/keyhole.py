@@ -1,4 +1,4 @@
-# VisFact/motifs/keyhole.py
+# visfact/motifs/keyhole.py
 import math, random
 from PIL import Image, ImageDraw, ImageChops, ImageFilter
 

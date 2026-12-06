@@ -1,4 +1,4 @@
-# VisFact/charts/common.py
+# visfact/charts/common.py
 from __future__ import annotations
 import random
 from dataclasses import dataclass
@@ -6,7 +6,7 @@ from typing import Any, Dict, List, Tuple
 
 try:
     # Optional: project palette (used for colored charts)
-    from VisFact.config import COLORS  # type: ignore[attr-defined]
+    from visfact.config import COLORS  # type: ignore[attr-defined]
 except Exception:
     # Fallback palette
     COLORS = [

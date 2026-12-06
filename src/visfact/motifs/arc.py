@@ -1,4 +1,4 @@
-# VisFact/motifs/arc.py
+# visfact/motifs/arc.py
 import math
 import random
 from typing import List, Tuple, Optional

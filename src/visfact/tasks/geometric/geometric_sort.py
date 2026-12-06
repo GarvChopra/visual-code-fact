@@ -1,4 +1,4 @@
-# VisFact/tasks/geometric/geometric_sort.py
+# visfact/tasks/geometric/geometric_sort.py
 from __future__ import annotations
 import math, random
 from typing import Any, Dict, List, Tuple, Optional
@@ -6,24 +6,24 @@ from dataclasses import dataclass
 
 from PIL import Image, ImageDraw
 
-from VisFact.base import Task
-from VisFact.registry import register_task
-from VisFact.config import MAX_BUILD_RETRIES
+from visfact.base import Task
+from visfact.registry import register_task
+from visfact.config import MAX_BUILD_RETRIES
 
 # Weighted choice helper (pattern used in tiles_missing_tiles)
 try:
-    from VisFact.utils.rng import choice_weighted  # preferred
+    from visfact.utils.rng import choice_weighted  # preferred
 except Exception:
     choice_weighted = None  # fallback
 
 # compose helper (does correct alpha blending to avoid fringe/halo)
 try:
-    from VisFact.utils.drawing import paste_rgba  # type: ignore
+    from visfact.utils.drawing import paste_rgba  # type: ignore
 except Exception:
     paste_rgba = None
 
-from VisFact.charts import choose_colors  # colored edges like charts palette
-from VisFact.geometry import (
+from visfact.charts import choose_colors  # colored edges like charts palette
+from visfact.geometry import (
     MIN_RELATIVE_GAP,
     graph_paper_rgb,
     sample_labels,

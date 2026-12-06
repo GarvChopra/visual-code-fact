@@ -1,4 +1,4 @@
-# VisFact/tasks/sequence/sequence_arithmetic.py
+# visfact/tasks/sequence/sequence_arithmetic.py
 import math, random
 from typing import Any, Dict, List, Tuple, Optional
 from PIL import Image, ImageDraw

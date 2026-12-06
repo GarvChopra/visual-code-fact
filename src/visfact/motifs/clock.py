@@ -1,4 +1,4 @@
-# VisFact/motifs/clock.py
+# visfact/motifs/clock.py
 import math
 from PIL import Image, ImageDraw
 from ..base import Motif

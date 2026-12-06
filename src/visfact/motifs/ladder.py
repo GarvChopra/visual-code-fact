@@ -1,5 +1,5 @@
-# VisFact/motifs/ladder.py
-# VisFact/motifs/ladder.py
+# visfact/motifs/ladder.py
+# visfact/motifs/ladder.py
 import random
 from PIL import Image, ImageDraw
 from ..base import Motif

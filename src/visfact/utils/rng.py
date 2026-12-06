@@ -1,4 +1,4 @@
-# VisFact/utils/rng.py
+# visfact/utils/rng.py
 import random
 from typing import Sequence, Any, List, Mapping
 

@@ -1,4 +1,4 @@
-# VisFact/tasks/tiles/__init__.py
+# visfact/tasks/tiles/__init__.py
 from .tiles_connected_components import TilesConnectedComponentTask
 from .tiles_shortest_path import TilesShortestPathTask
 from .tiles_missing_tiles import TilesMissingTilesTask

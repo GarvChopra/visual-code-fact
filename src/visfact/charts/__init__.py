@@ -1,4 +1,4 @@
-# VisFact/charts/__init__.py
+# visfact/charts/__init__.py
 from .common import (
     ChartSpec,
     CHART_MIN_K, CHART_MAX_K,

@@ -1,4 +1,4 @@
-# VisFact/motifs/arrow.py
+# visfact/motifs/arrow.py
 import math, random
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 

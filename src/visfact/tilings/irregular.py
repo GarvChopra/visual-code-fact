@@ -1,4 +1,4 @@
-# VisFact/tilings/irregular.py
+# visfact/tilings/irregular.py
 from __future__ import annotations
 import math, random
 from typing import Dict, List, Tuple

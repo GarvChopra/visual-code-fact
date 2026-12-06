@@ -1,4 +1,4 @@
-# VisFact/motifs/helpers.py
+# visfact/motifs/helpers.py
 import math, random
 from typing import List, Tuple
 from PIL import Image, ImageColor

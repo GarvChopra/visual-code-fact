@@ -1,4 +1,4 @@
-# VisFact/tasks/charts/__init__.py
+# visfact/tasks/charts/__init__.py
 from .charts_pie import ChartsPieTask
 from .charts_match_proportions import ChartsMatchProportionsTask
 

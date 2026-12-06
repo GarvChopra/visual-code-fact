@@ -1,4 +1,4 @@
-# VisFact/tasks/__init__.py
+# visfact/tasks/__init__.py
 from .symmetry import (
     SymmetryGridMirrorFillTask,
     SymmetrySceneMirrorIdentifyTask,

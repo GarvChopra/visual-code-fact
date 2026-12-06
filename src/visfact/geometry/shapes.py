@@ -1,4 +1,4 @@
-# VisFact/geometry/shapes.py
+# visfact/geometry/shapes.py
 from __future__ import annotations
 from dataclasses import dataclass
 from typing import Tuple, Optional

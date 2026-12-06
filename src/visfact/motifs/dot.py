@@ -1,4 +1,4 @@
-# VisFact/motifs/dot.py
+# visfact/motifs/dot.py
 import random
 from PIL import Image, ImageDraw
 

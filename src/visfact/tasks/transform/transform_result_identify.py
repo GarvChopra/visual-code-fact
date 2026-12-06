@@ -1,16 +1,16 @@
-# VisFact/tasks/transform/transform_result_identify.py
+# visfact/tasks/transform/transform_result_identify.py
 import random
 from typing import Any, Dict, List, Optional, Tuple
 from PIL import Image, ImageDraw
 
-from VisFact.base import Task
-from VisFact.registry import register_task
-from VisFact.config import (
+from visfact.base import Task
+from visfact.registry import register_task
+from visfact.config import (
     OUT_CELL, IMG_DIFF_MIN, OPT_UNIQUENESS_MIN, MAX_BUILD_RETRIES, OPT_HASH_MIN_BITS
 )
-from VisFact.tasks.symmetry.common import sig, strong_distinct, pairwise_unique  # reuse shared transform utils
-from VisFact.utils.specs import _prefer_asym_mode
-from VisFact.utils.drawing import (
+from visfact.tasks.symmetry.common import sig, strong_distinct, pairwise_unique  # reuse shared transform utils
+from visfact.utils.specs import _prefer_asym_mode
+from visfact.utils.drawing import (
     load_font, crisp_option_tile, labels_default,
     tight_crop_rgba, ensure_transparent, add_tile_border, paste_rgba
 )

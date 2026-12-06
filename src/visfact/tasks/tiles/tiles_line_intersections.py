@@ -1,4 +1,4 @@
-# VisFact/tasks/tiles/tiles_line_intersections.py
+# visfact/tasks/tiles/tiles_line_intersections.py
 from __future__ import annotations
 
 import random
@@ -6,11 +6,11 @@ from typing import Any, Dict, List, Optional, Set, Tuple
 
 from PIL import Image, ImageDraw
 
-from VisFact.base import Task
-from VisFact.registry import register_task
+from visfact.base import Task
+from visfact.registry import register_task
 from .common import MIN_TILING_WH, _max_wh_for, _out_px_for_dims
-from VisFact.tilings import TilingSpec, create_tiling
-from VisFact.config import MAX_BUILD_RETRIES
+from visfact.tilings import TilingSpec, create_tiling
+from visfact.config import MAX_BUILD_RETRIES
 from ...utils.rng import choice_weighted
 
 # --- use the exact 5 RectVenn colors (names + hex) -----------------------------

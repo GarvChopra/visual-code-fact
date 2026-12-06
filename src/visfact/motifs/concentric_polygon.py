@@ -1,4 +1,4 @@
-# VisFact/motifs/concentric_polygon.py
+# visfact/motifs/concentric_polygon.py
 import math
 from typing import List, Tuple
 from PIL import Image, ImageDraw, ImageChops

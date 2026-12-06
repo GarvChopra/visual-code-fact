@@ -1,4 +1,4 @@
-# VisFact/tasks/geometric/geometric_stack_count.py
+# visfact/tasks/geometric/geometric_stack_count.py
 from __future__ import annotations
 import math, random
 from dataclasses import dataclass
@@ -6,10 +6,10 @@ from typing import List, Tuple, Dict, Optional, Iterable
 
 from PIL import Image, ImageDraw
 
-from VisFact.base import Task
-from VisFact.registry import register_task
-from VisFact.config import MAX_BUILD_RETRIES
-from VisFact.geometry import graph_paper_rgb  # background
+from visfact.base import Task
+from visfact.registry import register_task
+from visfact.config import MAX_BUILD_RETRIES
+from visfact.geometry import graph_paper_rgb  # background
 
 # ------------------------------------------------------------
 # Tunables

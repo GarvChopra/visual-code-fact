@@ -1,4 +1,4 @@
-# VisFact/motifs/polyiamond.py
+# visfact/motifs/polyiamond.py
 import math
 import random
 from typing import List, Tuple

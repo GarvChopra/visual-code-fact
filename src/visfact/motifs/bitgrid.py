@@ -1,4 +1,4 @@
-# VisFact/motifs/bitgrid.py
+# visfact/motifs/bitgrid.py
 import random
 from typing import List
 from PIL import Image, ImageDraw

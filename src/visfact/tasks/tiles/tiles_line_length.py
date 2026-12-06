@@ -1,14 +1,14 @@
-# VisFact/tasks/tiles/tiles_line_length.py
+# visfact/tasks/tiles/tiles_line_length.py
 from __future__ import annotations
 
 import random
 from typing import Any, Dict, List, Optional, Set, Tuple
 
-from VisFact.base import Task
-from VisFact.registry import register_task
+from visfact.base import Task
+from visfact.registry import register_task
 from .common import MIN_TILING_WH, _max_wh_for, _out_px_for_dims  # sizing + bounds
-from VisFact.tilings import TilingSpec, create_tiling
-from VisFact.config import MAX_BUILD_RETRIES, COLORS_NAMES
+from visfact.tilings import TilingSpec, create_tiling
+from visfact.config import MAX_BUILD_RETRIES, COLORS_NAMES
 from ...utils.rng import choice_weighted
 from ...utils.colors import color_label
 from PIL import Image, ImageDraw

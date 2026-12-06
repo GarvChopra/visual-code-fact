@@ -1,4 +1,4 @@
-# VisFact/tasks/sequence/config.py
+# visfact/tasks/sequence/config.py
 from typing import Dict
 
 SEQ_CONFIG: Dict = {

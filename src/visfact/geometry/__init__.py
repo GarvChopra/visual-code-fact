@@ -1,4 +1,4 @@
-# VisFact/geometry/__init__.py
+# visfact/geometry/__init__.py
 from .common import (
     MIN_RELATIVE_GAP,
     graph_paper_rgb,

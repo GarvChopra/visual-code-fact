@@ -40,7 +40,7 @@ TASK_DISPLAY = {
     "transform_similarity_identify": "Transform Similarity Identify",
 }
 
-HF_DATASET = "xashru/VisFact"
+HF_DATASET = "GarvChopra/visfact"
 HF_EVAL_FILE = "data/eval-00000-of-00001.parquet"
 SAMPLES_PER_TASK = 8
 SAMPLE_SEED = 20260405

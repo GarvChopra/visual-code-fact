@@ -1,4 +1,4 @@
-# VisFact/utils/specs.py
+# visfact/utils/specs.py
 from dataclasses import is_dataclass, replace
 
 def clone_spec(spec, **updates):
