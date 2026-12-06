@@ -3,24 +3,32 @@ requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "click-harbor-factory"
+name = "visual-code-fact"
 version = "0.2.0"
-description = "Automated Harbor v0.25.x Feature-Development Task Factory for pallets/click"
+description = "VisFact synthetic visual reasoning environment & Harbor v0.25.x automated task factory for pallets/click"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 authors = [{ name = "GarvChopra", email = "garvchopra0810@gmail.com" }]
 dependencies = [
-  "harbor==0.25.*",
+  "Pillow>=9.0",
+  "PyYAML>=6.0",
+  "cairosvg>=2.7.0",
+  "tqdm>=4.66.0",
+  "datasets>=2.14.0",
+  "openpyxl>=3.1.2",
+  "numpy>=1.24",
   "pytest>=8.0",
 ]
 
 [project.optional-dependencies]
-llm = [
-  "openai>=1.40.0",
+harbor = [
+  "harbor==0.25.*",
 ]
 
 [project.scripts]
+visfact-generate = "visfact.generate:main"
+visfact-smoke = "visfact.smoke:main"
 click-factory = "click_task_factory.cli:main"
 
 [tool.setuptools]
@@ -30,7 +38,14 @@ package-dir = {"" = "src"}
 where = ["src"]
 
 [tool.setuptools.package-data]
-click_task_factory = ["patches/*.patch"]
+visfact = [
+  "icons/*.yaml",
+  "icons/*.txt",
+  "icons/svgs/*.svg",
+]
+click_task_factory = [
+  "patches/*.patch",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

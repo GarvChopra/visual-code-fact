@@ -12,18 +12,19 @@ index 2610d0e..b7d7d77 100644
  from .types import FLOAT as FLOAT
  from .types import FloatRange as FloatRange
 diff --git a/src/click/types.py b/src/click/types.py
-index a70fd58..78beb7f 100644
+index a70fd58..07fd6c7 100644
 --- a/src/click/types.py
 +++ b/src/click/types.py
-@@ -1,6 +1,7 @@
- import os
+@@ -2,7 +2,7 @@ import os
  import stat
  import sys
-+import datetime
  import typing as t
- from datetime import datetime
+-from datetime import datetime
++from datetime import datetime, timedelta
  from gettext import gettext as _
-@@ -1091,3 +1092,88 @@ BOOL = BoolParamType()
+ from gettext import ngettext
+ 
+@@ -1091,3 +1091,88 @@ BOOL = BoolParamType()
  
  #: A UUID parameter.
  UUID = UUIDParameterType()
@@ -47,8 +48,8 @@ index a70fd58..78beb7f 100644
 +
 +    def __init__(
 +        self,
-+        min: t.Optional[datetime.timedelta] = None,
-+        max: t.Optional[datetime.timedelta] = None,
++        min: t.Optional[timedelta] = None,
++        max: t.Optional[timedelta] = None,
 +        as_seconds: bool = False,
 +    ) -> None:
 +        self.min = min
