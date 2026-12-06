@@ -1,0 +1,54 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index e630501..1e49e61 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1234,6 +1234,7 @@ class Command(BaseCommand):
+         self._help_option: t.Optional[HelpOption] = None
+         self.no_args_is_help = no_args_is_help
+         self.hidden = hidden
++        self.mutually_exclusive: t.Tuple[str, ...] = tuple(mutually_exclusive or ())
+         self.deprecated = deprecated
+ 
+     def to_info_dict(self, ctx: Context) -> t.Dict[str, t.Any]:
+@@ -2553,6 +2554,7 @@ class Option(Parameter):
+         self.prompt_required = prompt_required
+         self.hide_input = hide_input
+         self.hidden = hidden
++        self.mutually_exclusive: t.Tuple[str, ...] = tuple(mutually_exclusive or ())
+ 
+         # If prompt is enabled but not required, then the option can be
+         # used as a flag to indicate using prompt or flag_value.
+@@ -2971,6 +2973,33 @@ class Option(Parameter):
+         return value, source
+ 
+ 
++    def handle_parse_result(
++        self, ctx: Context, opts: t.Mapping[str, t.Any], args: t.List[str]
++    ) -> t.Tuple[t.Any, t.List[str]]:
++        if self.mutually_exclusive and self.name is not None:
++            self_src = ctx.get_parameter_source(self.name)
++            self_provided = (
++                self.name in opts
++                or self_src in (ParameterSource.COMMANDLINE, ParameterSource.ENVIRONMENT)
++            )
++            if self_provided:
++                for other_name in self.mutually_exclusive:
++                    other_src = ctx.get_parameter_source(other_name)
++                    other_provided = (
++                        other_name in opts
++                        or other_src in (ParameterSource.COMMANDLINE, ParameterSource.ENVIRONMENT)
++                    )
++                    if other_provided:
++                        raise BadOptionUsage(
++                            self.name,
++                            _(
++                                "Option {opt!r} cannot be used together with {other!r}."
++                            ).format(opt=self.opts[0] if self.opts else self.name, other=other_name),
++                            ctx=ctx,
++                        )
++        return super().handle_parse_result(ctx, opts, args)
++
++
+ class Argument(Parameter):
+     """Arguments are positional parameters to a command.  They generally
+     provide fewer features than options but can have infinite ``nargs``

@@ -1,0 +1,25 @@
+version = "1.0"
+
+[metadata]
+task_id = "click-json-manifest"
+author_name = "GarvChopra"
+author_email = "garvchopra0810@gmail.com"
+repository = "https://github.com/pallets/click.git"
+base_commit = "934813e4d421071a1b3db3973c02fe2721359a6e"
+license = "BSD-3-Clause"
+difficulty = "medium"
+category = "feature-development"
+tags = ["python", "click", "introspection", "manifest", "json"]
+
+[agent]
+timeout_sec = 600.0
+
+[verifier]
+timeout_sec = 180.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory = "4G"
+storage = "10G"
+allow_internet = false

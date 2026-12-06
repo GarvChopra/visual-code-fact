@@ -1,0 +1,1 @@
+["tests/test_harbor_feature.py::test_format_table_basic_and_alignment","tests/test_harbor_feature.py::test_help_formatter_write_table_respects_indentation","tests/test_harbor_feature.py::test_format_table_invalid_alignment_raises"]
